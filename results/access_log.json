@@ -1,0 +1,49 @@
+{
+    "file": "access.log",
+    "total_requests": 3216723,
+    "methods": {
+        "GET": 2247848,
+        "POST": 918794,
+        "PUT": 70,
+        "DELETE": 1,
+        "OPTIONS": 39,
+        "HEAD": 49971
+    },
+    "top_ips": [
+        {
+            "ip": "193.106.31.130",
+            "count": 235209
+        },
+        {
+            "ip": "198.50.156.189",
+            "count": 167812
+        },
+        {
+            "ip": "5.112.235.245",
+            "count": 166722
+        }
+    ],
+    "top_longest_requests": [
+        {
+            "method": "POST",
+            "url": "/administrator/index.php",
+            "ip": "62.93.172.245",
+            "time": "23/Dec/2015:07:27:57 +0100",
+            "duration": 10000
+        },
+        {
+            "method": "GET",
+            "url": "/media/system/css/modal.css",
+            "ip": "213.162.68.113",
+            "time": "06/Jan/2016:18:47:57 +0100",
+            "duration": 10000
+        },
+        {
+            "method": "GET",
+            "url": "/images/phocagallery/almhuette/thumbs/phoca_thumb_m_terasse.jpg",
+            "ip": "194.166.55.43",
+            "time": "06/Jan/2016:21:29:02 +0100",
+            "duration": 10000
+        }
+    ]
+}
